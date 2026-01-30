@@ -1,0 +1,46 @@
+{
+  "generator": {
+    "mode": "Campaign",
+    "seed": null,
+    "randomize_seed": true,
+    "rate_per_sec": 0.5,
+    "sporadic_enabled": false,
+    "burst_chance": 0.1,
+    "burst_min_calls": 3,
+    "burst_max_calls": 10,
+    "lull_chance": 0.1,
+    "lull_min_sec": 30,
+    "lull_max_sec": 120,
+    "campaign": {
+      "total_calls": 1000,
+      "timeframe_sec": 86400,
+      "pace": "FAST",
+      "arrival_model": "Poisson",
+      "start_time_iso": null
+    }
+  },
+  "output": {
+    "batch_size": 100,
+    "dry_run": false,
+    "db": {
+      "enabled": false,
+      "dialect": "postgresql",
+      "sqlalchemy_url": "",
+      "odbc_string": "",
+      "host": "localhost",
+      "port": "5432",
+      "username": "postgres",
+      "password": "",
+      "database": "callgen",
+      "table_name": "staging_calls",
+      "create_table": true
+    },
+    "files": {
+      "enabled": true,
+      "output_dir": "./output",
+      "prefix": "calls",
+      "rotation": "Day"
+    }
+  }
+}
+
